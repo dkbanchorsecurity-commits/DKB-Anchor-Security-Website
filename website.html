@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Primary Meta Tags -->
+    <title>DKB Anchor Security Services Ltd. | Integrity, Excellence, Reliability</title>
+    <meta name="title" content="DKB Anchor Security Services Ltd. | Leading Security Firm in Ghana">
+    <meta name="description" content="DKB Anchor Security Services Ltd. provides premium manned guarding, CCTV monitoring, electric fencing, and risk assessment services in Accra, Ghana. Anchored in Integrity and Excellence.">
+    <meta name="keywords" content="Security services Ghana, manned guarding Accra, CCTV installation Ghana, electric fencing services, private security company Accra, DKB Anchor Security">
+    <meta name="author" content="DKB Anchor Security Services Ltd.">
+    <link rel="canonical" href="https://dkbanchorsecurity.com/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dkbanchorsecurity.com/">
+    <meta property="og:title" content="DKB Anchor Security Services Ltd. | Integrity, Excellence, Reliability">
+    <meta property="og:description" content="Professional security solutions tailored for homes and businesses in Ghana. Leading the industry with technology and vigilance.">
+    <meta property="og:image" content="https://placehold.co/1200x630/001f3f/FFD700?text=DKB+Anchor+Security">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://dkbanchorsecurity.com/">
+    <meta property="twitter:title" content="DKB Anchor Security Services Ltd. | Security Experts">
+    <meta property="twitter:description" content="Premium security services including Manned Guarding, CCTV, and Electric Fencing in Ghana.">
+    <meta property="twitter:image" content="https://placehold.co/1200x630/001f3f/FFD700?text=DKB+Anchor+Security">
+
+    <!-- JSON-LD Schema Markup (Structured Data) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SecurityService",
+      "name": "DKB Anchor Security Services Ltd.",
+      "alternateName": "DKB Anchor Security",
+      "url": "https://dkbanchorsecurity.com/",
+      "logo": "https://placehold.co/200x200/001f3f/FFD700?text=Logo",
+      "description": "Leading security provider in Ghana offering manned guarding, CCTV systems, and electric fencing.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Main Office, Security Plaza",
+        "addressLocality": "Accra",
+        "addressCountry": "GH"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+233-55-715-0062",
+        "contactType": "customer service",
+        "email": "info@dkbanchorsecurity.com"
+      },
+      "sameAs": [
+        "https://facebook.com/dkbanchor",
+        "https://instagram.com/dkbanchor",
+        "https://linkedin.com/company/dkbanchor"
+      ]
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://placehold.co/32x32/001f3f/FFD700?text=D" type="image/x-icon">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-blue: #001f3f;
+            --gold: #FFD700;
+            --white: #ffffff;
+            --accent-blue: #003366;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--deep-blue);
+            color: var(--white);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .text-gold {
+            color: var(--gold);
+        }
+        .border-gold {
+            border-color: var(--gold);
+        }
+        .card {
+            background-color: var(--accent-blue);
+            border: 1px solid var(--gold);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        .content-section {
+            display: none;
+            flex: 1;
+        }
+        .active-link {
+            border-bottom: 2px solid var(--gold);
+        }
+        .message-box {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 1rem 2rem;
+            border-radius: 0.5rem;
+            z-index: 1000;
+            transition: opacity 0.5s ease-in-out;
+            opacity: 0;
+            visibility: hidden;
+        }
+        .message-box.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        .slogan-tracking {
+            letter-spacing: 0.25em;
+        }
+        .social-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.375rem 1rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            color: #FFD700;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            white-space: nowrap;
+            text-decoration: none;
+        }
+        .social-btn:hover {
+            background-color: #FFD700;
+            color: #001f3f;
+            border-color: #FFD700;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--deep-blue);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-deep-blue">
+
+    <!-- Header -->
+    <header class="bg-deep-blue shadow-2xl border-b border-gold/20 sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-3 group" onclick="showSection('hero-section')">
+                <img src="https://placehold.co/100x100/001f3f/FFD700?text=Logo" alt="DKB Anchor Security Official Logo" class="h-10 w-auto">
+                <div class="flex flex-col text-left">
+                    <span class="text-xl md:text-2xl font-bold text-white leading-tight">DKB Anchor <span class="text-gold">Security</span></span>
+                    <span class="text-[8px] md:text-[10px] uppercase slogan-tracking text-gold font-bold">Integrity, Excellence, Reliability</span>
+                </div>
+            </a>
+            <nav class="hidden lg:block">
+                <ul class="flex space-x-8 text-lg font-medium">
+                    <li><a href="#" class="nav-link text-white hover:text-gold transition-colors duration-300 active-link" data-target="hero-section">Home</a></li>
+                    <li><a href="#" class="nav-link text-white hover:text-gold transition-colors duration-300" data-target="about-section">About Us</a></li>
+                    <li><a href="#" class="nav-link text-white hover:text-gold transition-colors duration-300" data-target="services-section">Services</a></li>
+                    <li><a href="#" class="nav-link text-white hover:text-gold transition-colors duration-300" data-target="contact-section">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="menu-button" class="lg:hidden text-white focus:outline-none" aria-label="Toggle Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-accent-blue py-4 border-b border-gold/20">
+            <ul class="flex flex-col items-center space-y-4 text-lg">
+                <li><a href="#" class="mobile-link block text-white hover:text-gold transition-colors duration-300 py-2" data-target="hero-section">Home</a></li>
+                <li><a href="#" class="mobile-link block text-white hover:text-gold transition-colors duration-300 py-2" data-target="about-section">About Us</a></li>
+                <li><a href="#" class="mobile-link block text-white hover:text-gold transition-colors duration-300 py-2" data-target="services-section">Services</a></li>
+                <li><a href="#" class="mobile-link block text-white hover:text-gold transition-colors duration-300 py-2" data-target="contact-section">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section id="hero-section" class="content-section relative py-20 md:py-32 flex flex-col items-center justify-center block" style="background: linear-gradient(135deg, #001f3f 0%, #003366 100%);">
+            <div class="container mx-auto px-6 text-center relative z-10">
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-white mb-6">
+                    Protecting What <span class="text-gold">Matters</span> Most
+                </h1>
+                <p class="text-xl md:text-2xl text-white/80 mb-10 max-w-2xl mx-auto italic">
+                    Customized security solutions anchored in our core values.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="w-full md:w-1/3"><img src="https://placehold.co/400x250/003366/FFD700?text=Security+Guards" alt="Professional Security Personnel" class="w-full rounded-lg shadow-xl border border-gold/30"></div>
+                    <div class="w-full md:w-1/3"><img src="https://placehold.co/400x250/003366/FFD700?text=CCTV+Surveillance" alt="Advanced CCTV Monitoring Center" class="w-full rounded-lg shadow-xl border border-gold/30"></div>
+                    <div class="w-full md:w-1/3"><img src="https://placehold.co/400x250/003366/FFD700?text=Electric+Fencing" alt="High Tension Electric Fence Installation" class="w-full rounded-lg shadow-xl border border-gold/30"></div>
+                </div>
+                <div class="mt-12">
+                    <a href="https://wa.me/233557150062" class="inline-flex items-center justify-center bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 hover:bg-green-500 hover:scale-105 shadow-xl">
+                        WhatsApp Us for Quotes
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about-section" class="content-section py-20 md:py-28 bg-white text-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center space-y-10 lg:space-y-0 lg:space-x-12 text-center lg:text-left">
+                    <div class="lg:w-1/2">
+                        <div class="rounded-lg shadow-2xl border-4 border-gold bg-deep-blue p-12 flex flex-col items-center justify-center min-h-[300px]">
+                            <img src="https://placehold.co/200x200/001f3f/FFD700?text=Logo" alt="DKB Anchor Security Brand Logo" class="h-32 w-auto">
+                            <span class="mt-6 text-2xl font-bold text-white uppercase tracking-widest slogan-tracking">DKB ANCHOR</span>
+                        </div>
+                        <div class="mt-4">
+                            <span class="text-deep-blue font-bold text-sm tracking-widest uppercase italic border-b border-gold pb-1">Integrity • Excellence • Reliability</span>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-4xl md:text-5xl font-bold text-deep-blue mb-6 underline decoration-gold decoration-4 underline-offset-8">About Our Security Firm</h2>
+                        <p class="text-lg leading-relaxed mb-6">
+                            <strong>DKB Anchor Security Services Ltd.</strong> is a leading provider of comprehensive security solutions in Ghana. With years of experience and a commitment to excellence, we offer tailored services to meet the unique needs of residential and commercial clients.
+                        </p>
+                        <p class="text-lg leading-relaxed">
+                            We use the latest technology and proven tactical strategies to deliver superior protection for homes, businesses, and high-profile events.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-20">
+                    <div class="bg-gray-50 p-8 rounded-xl border-l-8 border-gold shadow-md text-center">
+                        <h3 class="text-2xl font-bold text-deep-blue mb-4">Our Mission</h3>
+                        <p class="text-gray-700 italic">To provide innovative and effective security solutions that protect people, property, and assets through unwavering integrity and technological excellence.</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-xl border-l-8 border-gold shadow-md text-center">
+                        <h3 class="text-2xl font-bold text-deep-blue mb-4">Our Vision</h3>
+                        <p class="text-gray-700 italic">To be the most respected security provider globally, recognized for anchoring client safety with reliable, high-performance guarding and surveillance.</p>
+                    </div>
+                </div>
+
+                <div class="py-20 mt-10">
+                    <h3 class="text-4xl font-bold text-center text-deep-blue mb-12">Meet Our <span class="text-gold">Board of Directors</span></h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto text-white">
+                        <div class="card bg-deep-blue p-6 rounded-lg text-center shadow-lg border-gold">
+                            <img src="https://placehold.co/150x150/003366/FFD700?text=DKB" alt="David Kwame Blessings - CEO" class="h-28 w-28 mx-auto mb-4 rounded-full border-2 border-gold">
+                            <h4 class="text-xl font-semibold mb-1">David Kwame Blessings</h4>
+                            <p class="text-sm text-gold font-bold">Chairman & CEO</p>
+                            <p class="text-white/70 text-xs mt-2 italic">Visionary leader anchoring our strategy for growth and excellence.</p>
+                        </div>
+                        <div class="card bg-deep-blue p-6 rounded-lg text-center shadow-lg border-gold">
+                            <img src="https://placehold.co/150x150/003366/FFD700?text=Solace" alt="Solace Tublu - Intelligence Officer" class="h-28 w-28 mx-auto mb-4 rounded-full border-2 border-gold">
+                            <h4 class="text-xl font-semibold mb-1">Solace Tublu</h4>
+                            <p class="text-sm text-gold font-bold">Intelligence Officer</p>
+                            <p class="text-white/70 text-xs mt-2 italic">Expert in security intelligence and threat analysis.</p>
+                        </div>
+                        <div class="card bg-deep-blue p-6 rounded-lg text-center shadow-lg border-gold">
+                            <img src="https://placehold.co/150x150/003366/FFD700?text=Bernice" alt="Bernice Nimarko - Secretary" class="h-28 w-28 mx-auto mb-4 rounded-full border-2 border-gold">
+                            <h4 class="text-xl font-semibold mb-1">Bernice Afrima Nimarko</h4>
+                            <p class="text-sm text-gold font-bold">Secretary</p>
+                            <p class="text-white/70 text-xs mt-2 italic">Managing corporate governance and executive communications.</p>
+                        </div>
+                        <div class="card bg-deep-blue p-6 rounded-lg text-center shadow-lg border-gold">
+                            <img src="https://placehold.co/150x150/003366/FFD700?text=Evelyn" alt="Evelyn Awash - Marketing Manager" class="h-28 w-28 mx-auto mb-4 rounded-full border-2 border-gold">
+                            <h4 class="text-xl font-semibold mb-1">Evelyn Awash</h4>
+                            <p class="text-sm text-gold font-bold">Marketing Manager</p>
+                            <p class="text-white/70 text-xs mt-2 italic">Driving growth through strategic marketing and brand development.</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto mt-8 text-white">
+                        <div class="card bg-deep-blue p-6 rounded-lg text-center shadow-lg border-gold">
+                            <img src="https://placehold.co/150x150/003366/FFD700?text=Rejoice" alt="Rejoice Tublu - HR Manager" class="h-28 w-28 mx-auto mb-4 rounded-full border-2 border-gold">
+                            <h4 class="text-xl font-semibold mb-1">Rejoice Mawunyo Tublu</h4>
+                            <p class="text-sm text-gold font-bold">Human Resource Manager</p>
+                            <p class="text-white/70 text-xs mt-2 italic">Overseeing personnel development and employee welfare.</p>
+                        </div>
+                        <div class="card bg-deep-blue p-6 rounded-lg text-center shadow-lg border-gold">
+                            <img src="https://placehold.co/150x150/003366/FFD700?text=Foster" alt="Foster Komladza - Operations Director" class="h-28 w-28 mx-auto mb-4 rounded-full border-2 border-gold">
+                            <h4 class="text-xl font-semibold mb-1">Foster Komladza</h4>
+                            <p class="text-sm text-gold font-bold">Operations Director</p>
+                            <p class="text-white/70 text-xs mt-2 italic">Managing tactical security deployments and field ops.</p>
+                        </div>
+                        <div class="card bg-deep-blue p-6 rounded-lg text-center shadow-lg border-gold">
+                            <img src="https://placehold.co/150x150/003366/FFD700?text=Faustina" alt="Faustina Papunaa - Safety Manager" class="h-28 w-28 mx-auto mb-4 rounded-full border-2 border-gold">
+                            <h4 class="text-xl font-semibold mb-1">Faustina Papunaa</h4>
+                            <p class="text-sm text-gold font-bold">Safety Manager</p>
+                            <p class="text-white/70 text-xs mt-2 italic">Implementing safety standards for an accident-free environment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services-section" class="content-section py-20 md:py-28 bg-deep-blue">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Security <span class="text-gold">Services</span></h2>
+                <p class="text-gold/80 mb-12 uppercase tracking-widest text-sm font-bold">Professional Security Solutions in Ghana</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mt-12 text-left">
+                    <div class="card p-8 rounded-lg text-center shadow-lg">
+                        <img src="https://placehold.co/100x100/003366/FFD700?text=Guarding" alt="Manned Guarding Services Icon" class="h-16 w-16 mx-auto mb-4 rounded-full">
+                        <h3 class="text-xl font-semibold text-white mb-2">Manned Guarding</h3>
+                        <p class="text-white/80 text-sm">Professional and highly trained security personnel for on-site protection, access control, and rapid response.</p>
+                    </div>
+                    <div class="card p-8 rounded-lg text-center shadow-lg">
+                        <img src="https://placehold.co/100x100/003366/FFD700?text=CCTV+Monitor" alt="CCTV Monitoring Services Icon" class="h-16 w-16 mx-auto mb-4 rounded-full">
+                        <h3 class="text-xl font-semibold text-white mb-2">CCTV Systems Monitoring</h3>
+                        <p class="text-white/80 text-sm">Off-site 24/7 proactive surveillance of your premises using advanced video analytics and remote monitoring centers.</p>
+                    </div>
+                    <div class="card p-8 rounded-lg text-center shadow-lg">
+                        <img src="https://placehold.co/100x100/003366/FFD700?text=Alarm" alt="Alarm Installation Services Icon" class="h-16 w-16 mx-auto mb-4 rounded-full">
+                        <h3 class="text-xl font-semibold text-white mb-2">Alarm Installation & Monitoring</h3>
+                        <p class="text-white/80 text-sm">State-of-the-art intrusion detection systems with immediate tactical intervention upon alarm activation.</p>
+                    </div>
+                    <div class="card p-8 rounded-lg text-center shadow-lg">
+                        <img src="https://placehold.co/100x100/003366/FFD700?text=Camera" alt="CCTV Camera Installation Icon" class="h-16 w-16 mx-auto mb-4 rounded-full">
+                        <h3 class="text-xl font-semibold text-white mb-2">CCTV Camera Installation</h3>
+                        <p class="text-white/80 text-sm">Professional setup of high-definition surveillance networks tailored to cover critical blind spots and entry points.</p>
+                    </div>
+                    <div class="card p-8 rounded-lg text-center shadow-lg">
+                        <img src="https://placehold.co/100x100/003366/FFD700?text=Risk" alt="Risk Assessment Security Icon" class="h-16 w-16 mx-auto mb-4 rounded-full">
+                        <h3 class="text-xl font-semibold text-white mb-2">Risk Assessment</h3>
+                        <p class="text-white/80 text-sm">Comprehensive security audits and vulnerability mapping to identify and mitigate potential threats before they manifest.</p>
+                    </div>
+                    <div class="card p-8 rounded-lg text-center shadow-lg border-2 border-gold">
+                        <img src="https://placehold.co/100x100/003366/FFD700?text=Fence" alt="Electric Fencing Security Icon" class="h-16 w-16 mx-auto mb-4 rounded-full">
+                        <h3 class="text-xl font-semibold text-white mb-2">Electric Fencing</h3>
+                        <p class="text-white/80 text-sm">Installation and maintenance of high-tension perimeter security systems with automated alarm integration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact-section" class="content-section py-20 md:py-28 bg-deep-blue">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-12">Contact Our <span class="text-gold">Security Team</span></h2>
+                <div class="max-w-xl mx-auto">
+                    <div id="message-box" class="message-box bg-red-600 text-white rounded-lg p-4 shadow-lg"></div>
+                    <form id="contact-form" action="https://formspree.io/f/mwvpbgqk" method="POST" class="space-y-6 text-left">
+                        <div class="space-y-2">
+                            <label for="name" class="text-white font-semibold">Your Name</label>
+                            <input type="text" name="name" id="name" placeholder="John Doe" required class="w-full bg-white text-gray-900 rounded-lg p-4 border-2 border-transparent focus:border-gold outline-none">
+                        </div>
+                        <div class="space-y-2">
+                            <label for="email" class="text-white font-semibold">Your Email Address</label>
+                            <input type="email" name="email" id="email" placeholder="john@example.com" required class="w-full bg-white text-gray-900 rounded-lg p-4 border-2 border-transparent focus:border-gold outline-none">
+                        </div>
+                        <div class="space-y-2">
+                            <label for="message" class="text-white font-semibold">Inquiry Message</label>
+                            <textarea name="message" id="message" rows="4" placeholder="How can we assist you with your security needs?" required class="w-full bg-white text-gray-900 rounded-lg p-4 border-2 border-transparent focus:border-gold outline-none"></textarea>
+                        </div>
+                        <button type="submit" id="send-email-btn" class="w-full bg-gold text-deep-blue py-4 rounded-full font-bold text-lg hover:brightness-110 shadow-xl transition-all">
+                            Submit Security Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="bg-deep-blue border-t border-gold/20 pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div class="space-y-6 text-center md:text-left">
+                    <div class="flex items-center justify-center md:justify-start space-x-3">
+                        <img src="https://placehold.co/100x100/001f3f/FFD700?text=Logo" alt="DKB Anchor Security Logo" class="h-12 w-auto">
+                        <span class="text-2xl font-bold text-white">DKB Anchor <span class="text-gold">Security</span></span>
+                    </div>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Leading the security industry in Ghana with cutting-edge technology and human vigilance. We anchor your safety through our core values.
+                    </p>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-3">
+                        <a href="https://facebook.com/dkbanchor" target="_blank" rel="noopener noreferrer" class="social-btn">Facebook</a>
+                        <a href="https://instagram.com/dkbanchor" target="_blank" rel="noopener noreferrer" class="social-btn">Instagram</a>
+                        <a href="https://linkedin.com/company/dkbanchor" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+                        <a href="https://tiktok.com/@dkbanchor" target="_blank" rel="noopener noreferrer" class="social-btn">TikTok</a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="text-center md:text-left">
+                    <h4 class="text-white font-bold text-lg mb-8 uppercase tracking-widest border-l-4 border-gold pl-3">Navigation</h4>
+                    <ul class="space-y-4 text-white/70 text-sm">
+                        <li><a href="#" class="hover:text-gold transition-colors block" onclick="showSection('hero-section')">Home</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors block" onclick="showSection('about-section')">About Our Firm</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors block" onclick="showSection('services-section')">Security Services</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors block" onclick="showSection('contact-section')">Request Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="text-center md:text-left">
+                    <h4 class="text-white font-bold text-lg mb-8 uppercase tracking-widest border-l-4 border-gold pl-3">Contact</h4>
+                    <ul class="space-y-5 text-white/70 text-sm">
+                        <li class="flex items-start justify-center md:justify-start space-x-3">
+                            <span class="text-gold mt-1">📧</span>
+                            <a href="mailto:info@dkbanchorsecurity.com" class="hover:text-gold transition-colors">info@dkbanchorsecurity.com</a>
+                        </li>
+                        <li class="flex items-start justify-center md:justify-start space-x-3">
+                            <span class="text-gold mt-1">📞</span>
+                            <div class="space-y-1">
+                                <a href="tel:+233557150062" class="hover:text-gold transition-colors block">+233 55 715 0062</a>
+                                <a href="tel:+233207816778" class="hover:text-gold transition-colors block">+233 20 781 6778</a>
+                            </div>
+                        </li>
+                        <li class="flex items-center justify-center md:justify-start space-x-3">
+                            <span class="text-green-500 font-bold">●</span>
+                            <a href="https://wa.me/233557150062" class="text-green-500 hover:underline">WhatsApp Support</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Address -->
+                <div class="text-center md:text-left">
+                    <h4 class="text-white font-bold text-lg mb-8 uppercase tracking-widest border-l-4 border-gold pl-3">Location</h4>
+                    <ul class="space-y-4 text-white/70 text-sm">
+                        <li class="flex items-start justify-center md:justify-start space-x-3 leading-relaxed">
+                            <span class="text-gold">📍</span>
+                            <span>Main Office, Security Plaza,<br>Accra, Ghana</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left space-y-4 md:space-y-0">
+                <p class="text-white/40 text-xs">
+                    &copy; 2024 <span class="text-gold font-bold">DKB Anchor Security Services Ltd.</span> Registered in Ghana.
+                </p>
+                <div id="current-time-footer" class="text-gold/60 font-mono text-[10px] uppercase tracking-tighter"></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tawk.to Script Integration -->
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src='https://embed.tawk.to/6958673925462c197df854f5/1je0l6eii';
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+
+    <script>
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const navLinks = document.querySelectorAll('.nav-link, .mobile-link');
+        const contentSections = document.querySelectorAll('.content-section');
+        
+        function showSection(targetId) {
+            contentSections.forEach(section => {
+                section.style.display = 'none';
+            });
+            const target = document.getElementById(targetId);
+            if(target) target.style.display = 'block';
+
+            navLinks.forEach(link => {
+                link.classList.remove('active-link');
+                if (link.dataset.target === targetId) {
+                    link.classList.add('active-link');
+                }
+            });
+            if (!mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+            window.scrollTo({ top: 0, behavior: 'instant' });
+        }
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', (event) => {
+                event.preventDefault();
+                const target = link.dataset.target;
+                if (target) {
+                    showSection(target);
+                }
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            showSection('hero-section');
+        });
+
+        function updateTime() {
+            const now = new Date();
+            const timeElement = document.getElementById('current-time-footer');
+            const options = { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            if(timeElement) timeElement.textContent = now.toLocaleString('en-US', options);
+        }
+
+        updateTime();
+        setInterval(updateTime, 1000);
+
+        function displayMessage(message, type = 'error') {
+            const messageBox = document.getElementById('message-box');
+            messageBox.textContent = message;
+            messageBox.className = `message-box ${type === 'error' ? 'bg-red-600' : 'bg-green-600'} text-white rounded-lg p-4 shadow-lg show`;
+            setTimeout(() => {
+                messageBox.classList.remove('show');
+            }, 3000);
+        }
+
+        const form = document.getElementById('contact-form');
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const submitBtn = document.getElementById('send-email-btn');
+            const originalText = submitBtn.textContent;
+            
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+
+            const formData = new FormData(form);
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    displayMessage('Thank you! Your inquiry has been submitted.', 'success');
+                    form.reset();
+                } else {
+                    const data = await response.json();
+                    if (data.errors) {
+                        displayMessage(data.errors.map(error => error.message).join(", "), 'error');
+                    } else {
+                        displayMessage('Oops! There was a problem submitting your form.', 'error');
+                    }
+                }
+            } catch (error) {
+                displayMessage('Oops! Connection error. Please try again.', 'error');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+            }
+        });
+    </script>
+</body>
+</html>
